@@ -69,6 +69,7 @@
                 pkgs.brave-origin       # Browser
                 pkgs.yazi               # Terminal file manager
                 pkgs.brightnessctl
+                pkgs.dia
             ])++
 
             # Productivity
@@ -86,6 +87,7 @@
                 wget
                 curl
                 unzip
+                unrar
                 
                 # Version control
                 git
