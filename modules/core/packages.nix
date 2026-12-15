@@ -54,6 +54,11 @@
             (lib.optionals config.music.enable [
                 pkgs.qjackctl           # Jack server
                 pkgs.tone3000           # Guitar/bass amp (really cool)
+                pkgs.furnace            # Chiptune tracker
+                pkgs.renoise            # Traker-based DAW
+                pkgs.lsp-plugins        # Collection of audio plugins
+                pkgs.vital              # Wavetable synth (serum-like)
+                pkgs.odin2              # Synth
             ])++
 
             # Gamedev
