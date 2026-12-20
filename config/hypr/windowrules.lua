@@ -47,6 +47,16 @@ hl.window_rule({
     no_focus = true,
 })
 
+-- Debug Godot window
+hl.window_rule({
+    name = "godot-debug-float",
+    match = {
+        class = "^(Godot)$",
+        initial_title = "^(.*)(DEBUG)(.*)$",
+    },
+    float = true,
+})
+
 -- Layer rules also return a handle.
 -- local overlayLayerRule = hl.layer_rule({
 --     name  = "no-anim-overlay",
