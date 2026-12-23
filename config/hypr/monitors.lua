@@ -14,6 +14,13 @@ hl.monitor({
     position = "-1920x0",
 })
 
+-- Disable auto-switch to HDR
+hl.config({
+    render = {
+        cm_auto_hdr = 0,
+    }
+})
+
 -- Workspaces 1 to 5 on main monitor
 hl.workspace_rule({ workspace = "1", monitor = "HDMI-A-1" })
 hl.workspace_rule({ workspace = "2", monitor = "HDMI-A-1" })
