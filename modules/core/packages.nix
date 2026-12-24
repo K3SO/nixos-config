@@ -63,7 +63,7 @@
 
             # Gamedev
             (lib.optionals config.gamedev.enable [
-                pkgs.godot              # Game engine
+                pkgs.godot_4_8          # Game engine
                 pkgs.blender            # 3D modeling software
                 pkgs.aseprite           # Pixel art editor
                 pkgs.gimp               # Image editor
