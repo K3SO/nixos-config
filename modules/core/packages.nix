@@ -92,7 +92,9 @@
                 # Utility
                 wget
                 curl
+                zip
                 unzip
+                rar
                 unrar
                 
                 # Version control
