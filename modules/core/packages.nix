@@ -71,7 +71,8 @@
 
             # Desktop
             (lib.optionals config.desktop.enable [
-                pkgs.brave-origin       # Browser
+                pkgs.brave-origin       # Chromium based browser
+                pkgs.librewolf          # Firefox based browser
                 pkgs.yazi               # Terminal file manager
                 pkgs.brightnessctl
                 pkgs.dia
